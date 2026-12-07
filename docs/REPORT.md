@@ -300,7 +300,7 @@ The zip holds the scanner, the dashboard and two launchers. It contains no scan 
 
 To look at the last result again without signing in, double-click **Open Last Result.bat**. The scanner needs Windows and Python 3.9 or newer, and nothing else; `README.txt` in the zip explains how to point it at a Teamcenter installed outside `C:\SIEMENSOG\tc2406`.
 
-**Source code:** [github.com/Dhruva-kash/teamcenter-integration-scanner](https://github.com/Dhruva-kash/teamcenter-integration-scanner). The repository is private, so only people given access can open it. It holds the scanner, the dashboard, the tests and the launchers, but no scan results.
+**Source code:** [github.com/Dhruva-kash/integration-scanner](https://github.com/Dhruva-kash/integration-scanner), with a copy in [github.com/Dhruva-kash/teamcenter-integration-scanner](https://github.com/Dhruva-kash/teamcenter-integration-scanner). Both repositories are private, so only people given access can open them. They hold the scanner, the dashboard, the tests and the launchers, but no scan results, env files or email addresses.
 
 ## Not covered yet
 
