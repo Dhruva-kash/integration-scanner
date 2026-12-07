@@ -9,9 +9,12 @@ It only reads. It changes nothing in Teamcenter.
 
 The full findings for the DHRUVA environment are in [docs/REPORT.md](docs/REPORT.md).
 
+**Repository:** [github.com/Dhruva-kash/integration-scanner](https://github.com/Dhruva-kash/integration-scanner)
+(private; a copy is kept in [teamcenter-integration-scanner](https://github.com/Dhruva-kash/teamcenter-integration-scanner)).
+
 ## Download
 
-The ready-to-run zip is [`dist/TC_Integration_Scanner.zip`](dist/TC_Integration_Scanner.zip): open it on GitHub
+The ready-to-run zip is [`dist/TC_Integration_Scanner.zip`](https://github.com/Dhruva-kash/integration-scanner/blob/main/dist/TC_Integration_Scanner.zip): open it on GitHub
 and click the download button, unzip it on the Teamcenter server, then double-click
 **Run Integration Scan.bat**.
 
