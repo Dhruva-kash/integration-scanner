@@ -1,0 +1,16 @@
+# Scan results describe a real Teamcenter environment: never commit them
+integration_inventory*.json
+live_debug/
+
+# Generated
+__pycache__/
+.pytest_cache/
+*.pyc
+dist/*.zip
+dist/TC_Integration_Scanner/*.py
+
+# Report material (kept locally)
+report_screenshots/
+
+# Local tool settings
+.claude/settings.local.json
