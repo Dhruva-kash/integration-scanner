@@ -7,6 +7,8 @@ saved queries, workflow templates and handlers, Dispatcher requests).
 
 It only reads. It changes nothing in Teamcenter.
 
+The full findings for the DHRUVA environment are in [docs/REPORT.md](docs/REPORT.md).
+
 ## Run it
 
 On the Teamcenter server, double-click **`dist/TC_Integration_Scanner/Run Integration Scan.bat`**,
