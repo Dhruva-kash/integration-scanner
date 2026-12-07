@@ -9,7 +9,9 @@ It only reads. It changes nothing in Teamcenter.
 
 WHERE TO GET IT
 ---------------
-The latest zip, TC_Integration_Scanner.zip, is kept in two places:
+The latest zip, TC_Integration_Scanner.zip, is kept in three places:
+- On GitHub (private; ask for access), folder dist:
+  https://github.com/Dhruva-kash/integration-scanner
 - In the integration report, section "Get the scanner":
   https://claude.ai/artifact/FwyKUUVeRX4WPYtwCXt1K8
 - On the build PC:
