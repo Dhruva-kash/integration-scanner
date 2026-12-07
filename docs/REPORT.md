@@ -289,7 +289,7 @@ The dashboard follows the computer's light or dark setting, and the button at th
 
 ## Get the scanner
 
-**Download:** [`dist/TC_Integration_Scanner.zip`](../dist/TC_Integration_Scanner.zip) (48 KB). On GitHub, open it and click the download button.
+**Download:** TC_Integration_Scanner.zip (48 KB), attached to the [live report](https://claude.ai/artifact/FwyKUUVeRX4WPYtwCXt1K8), or from GitHub: [dist/TC_Integration_Scanner.zip](https://github.com/Dhruva-kash/teamcenter-integration-scanner/blob/main/dist/TC_Integration_Scanner.zip). On GitHub, open the file and click the download button; only people with access to the private repository can open it.
 
 The zip holds the scanner, the dashboard and two launchers. It contains no scan results, so it describes no environment.
 
