@@ -13,3 +13,9 @@ report_screenshots/
 
 # Local tool settings
 .claude/settings.local.json
+
+# Environment and secret files: never commit
+.env
+.env.*
+*.env
+!.env.example
