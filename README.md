@@ -9,9 +9,15 @@ It only reads. It changes nothing in Teamcenter.
 
 The full findings for the DHRUVA environment are in [docs/REPORT.md](docs/REPORT.md).
 
+## Download
+
+The ready-to-run zip is [`dist/TC_Integration_Scanner.zip`](dist/TC_Integration_Scanner.zip): open it on GitHub
+and click the download button, unzip it on the Teamcenter server, then double-click
+**Run Integration Scan.bat**.
+
 ## Run it
 
-On the Teamcenter server, double-click **`dist/TC_Integration_Scanner/Run Integration Scan.bat`**,
+On the Teamcenter server, double-click **`Run Integration Scan.bat`** in the unzipped folder,
 or from a terminal:
 
 ```powershell
@@ -49,7 +55,9 @@ for another location, and `--tc-url http://SERVER:8080/tc` if the web tier is no
 
 ## Building the shareable zip
 
-Copy the three `.py` files into `dist/TC_Integration_Scanner/` and zip that folder.
+Copy the three `.py` files into `dist/TC_Integration_Scanner/` and zip that folder as
+`dist/TC_Integration_Scanner.zip`. Rebuild and commit the zip whenever the code changes, so the download
+stays in step with the source.
 
 ## Security
 

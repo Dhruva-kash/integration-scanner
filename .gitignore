@@ -6,7 +6,6 @@ live_debug/
 __pycache__/
 .pytest_cache/
 *.pyc
-dist/*.zip
 dist/TC_Integration_Scanner/*.py
 
 # Report material (kept locally)

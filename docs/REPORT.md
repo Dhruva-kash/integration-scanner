@@ -289,7 +289,7 @@ The dashboard follows the computer's light or dark setting, and the button at th
 
 ## Get the scanner
 
-**Download:** in this repository, the [`dist/TC_Integration_Scanner`](../dist/TC_Integration_Scanner) folder plus the three `.py` files at the top level; the zip is also attached to the live report.
+**Download:** [`dist/TC_Integration_Scanner.zip`](../dist/TC_Integration_Scanner.zip) (48 KB). On GitHub, open it and click the download button.
 
 The zip holds the scanner, the dashboard and two launchers. It contains no scan results, so it describes no environment.
 
